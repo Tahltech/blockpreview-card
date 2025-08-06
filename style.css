@@ -1,0 +1,83 @@
+*{
+    padding: 0%;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --basefont: 16px;
+    --Yellow: hsl(47, 88%, 63%);
+    --White: hsl(0, 0%, 100%);
+    --Gray500: hsl(0, 0%, 42%);
+    --Gray950: hsl(0, 0%, 7%);
+
+}
+@font-face {
+    font-family: 'figtree';
+    src: url("./assets/fonts/Figtree-Italic-VariableFont_wght.ttf");
+    src: url("./assets/fonts/Figtree-VariableFont_wght.ttf");
+}
+
+body {
+    margin: 0;
+    font-family: 'figtree', sans-serif;
+    font-size: var(--basefont);
+    background-color: var(--Yellow);
+    min-height: 100vh;
+
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.card {
+   background-color: var(--White);
+  width: 315px;
+  padding: 18px;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  box-shadow:8px 8px  0px 0px var(--Gray950);
+   border: 1px solid var(--Gray950);
+}
+.learning {
+    background-color: var(--Yellow);
+    width: 80px;
+    text-align: center;
+    font-weight: 800;
+    margin-bottom: 15px;
+
+
+}
+h1{
+    font-size: 20px;
+    color: var(--Gray950);
+    margin-bottom: 15px;
+    margin-top: 15px;
+    font-weight: 800;
+
+}
+section > img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+.buttom{
+    margin-top: 15px;
+    font-weight: bold;
+    color: var(--Gray950);
+    display: flex;
+    gap: 15px;
+    align-items: center;
+
+    
+   
+
+}
+.buttom > img{
+width: 25px;
+vertical-align: middle;
+height: 24;
+
+}
